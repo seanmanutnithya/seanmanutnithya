@@ -26,7 +26,7 @@
 ### 👨‍💻 About Me
 
 ```typescript
-const sean = {
+const sean_manutnithya = {
   location: "Phnom Penh, Cambodia 🇰🇭",
   education: {
     university: "Institute of Technology of Cambodia (ITC)",
